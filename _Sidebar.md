@@ -1,6 +1,3 @@
-<br>
-<hr>
-
 ### General
 * [[Home]]
 * [[Mod Overview]]
@@ -49,6 +46,3 @@
   * [[Operator Nodes|Adding Operator Nodes]]
   * [[Sink Nodes|Adding Sink Nodes]]
 </details>
-
-<hr>
-<br>
