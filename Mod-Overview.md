@@ -12,7 +12,7 @@ These serve as the I/O for your network. Every network (that's connected to the 
 
 By default, Network Anchors can interact with the world in a few ways:
 * Read and write [[analog|Analog Signals]] or [[boolean|Boolean Signals]] signals from/to any adjacent block or face
-* Read and write any supported signal to a [Network Cache](#Network-Cache) for later use, either by the same network or a separate one
+* Read and write any supported signal to a [Network Cache](#Network-Caches) for later use, either by the same network or a separate one
 * Read the [[NBT data|NBT Signals]] of any adjacent block
 * Fetch [[Block Info|Source Nodes#Block-Info]] of adjacent blocks
 * Fetch any other data via nodes listed under [[Source Nodes]] with an anchor link input
