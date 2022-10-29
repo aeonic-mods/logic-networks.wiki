@@ -1,3 +1,4 @@
+<br>
 <hr>
 
 ### General
@@ -50,3 +51,4 @@
 </details>
 
 <hr>
+<br>
