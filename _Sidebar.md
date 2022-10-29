@@ -3,7 +3,7 @@
 * [[Mod Overview]]
 * [[Implementation Overview]]
 
-<hr>
+##
 
 ### Usage
 #### Network Programming
@@ -31,7 +31,7 @@
 * [[Network Caches|Network Cache]]
 * [[Wrench]]
 
-<hr>
+##
 
 ### Implementation
 #### Adding Functionality
