@@ -6,8 +6,7 @@
 <hr>
 
 ### Usage
-<details>
-<summary>Network Programming</summary>
+#### Network Programming
 
 * [[Network Graph]]
 * [[Signals]]
@@ -22,27 +21,22 @@
   * [[Operator Nodes]]
   * [[Sink Nodes]]
 * [[Network Execution]]
-</details>
 
-<details>
-<summary>Blocks & Items</summary>
+#### Blocks & Items
 
 * [[Network Controller]]
 * [[Network Anchors]]
   * [[Anchor I/O]]
   * [[Linking Cards]]
 * [[Network Caches]]
-</details>
 
 <hr>
 
 ### Implementation
-<details>
-<summary>Adding Functionality</summary>
+#### Adding Functionality
 
 * [[Adding Signals]]
 * [[Adding Nodes]]
   * [[Source Nodes|Adding Source Nodes]]
   * [[Operator Nodes|Adding Operator Nodes]]
   * [[Sink Nodes|Adding Sink Nodes]]
-</details>
