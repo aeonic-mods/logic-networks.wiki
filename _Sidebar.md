@@ -25,10 +25,10 @@
 #### Blocks & Items
 
 * [[Network Controller]]
-* [[Network Anchors]]
+* [[Network Anchors|Network Anchor]]
   * [[Anchor I/O]]
-  * [[Linking Cards]]
-* [[Network Caches]]
+  * [[Linking Cards|Linking Card]]
+* [[Network Caches|Network Cache]]
 * [[Wrench]]
 
 <hr>
