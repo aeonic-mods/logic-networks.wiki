@@ -2,10 +2,10 @@ Logic Networks is a mod about programming advanced logic and logistics systems a
 
 Rather than simply serving as the go-between for connected machines and interfaces, **Logic Networks serves more to manipulate signals passing through its programmable networks**--not just `A -> B`, but rather `A + B -> some complicated bullshit -> C`. As an example, massive redstone systems to decode binary digits for a 7-segment-display (with all the slowness of in-world redstone circuits) can be condensed and simplified to be entirely contained within a network, reading an integer input signal and outputting 7 different signals for the display--and doing it **all in a single server tick**.
 
-## Getting Started
+# Getting Started
 Besides a few intermediary crafting components, the mod comprises of a few key blocks and items:
 
-### Network Anchors
+## Network Anchors
 *Main page: [[Network Anchor]]*
 
 These serve as the I/O for your network. Every network (that's connected to the world somehow) will have at least one entry point or exit point linked to an anchor. These are unique among analogous blocks from other mods (such as XNet's connectors) in a few ways, but the major difference that may take getting used to is an anchor doesn't really "belong" to a network in the sense that others might. Rather, an anchor stands on its own and can be *referenced* by any number of networks that use it, as long as the anchor is loaded. Further, each operation using an anchor only deals with one face of it; [[Linking Card|Linking Cards]] define a direction used by the network.
@@ -23,7 +23,7 @@ Network anchors can be hidden within any solid (full cube shaped) block by right
 
 [[More Info|Network Anchor]]
 
-### Network Caches
+## Network Caches
 *Main page: [[Network Cache]]*
 
 These serve as persistent data storage for a network, allowing any signal that's defined as cache-writable to be read or written (see [[Signals]] for a list). A network cache contains one single slot for data of each type; that is, if a redstone signal of 0 is written by an anchor on the north side, then a redstone signal of 15 is written by an anchor on the east side, the contained redstone value will be 15 as it overwrites the previous one. However, a separate integer signal value of 30 can be written and will be stored alongside the redstone value.
@@ -34,7 +34,7 @@ Network Caches can be covered with a facade similarly to [Anchors](#Network-Anch
 
 [[More Info|Network Cache]]
 
-### Network Controllers
+## Network Controllers
 *Main page: [[Network Controller]]*
 
 This is the heart of a network and does all of the heavy lifting: as mentioned previously, Network Anchors don't actually do anything on their own but serve as the in-world "anchor" for a network; a point for it to interact with the world. The Controller has a gui to configure (as of now) two settings, redstone control and ticks per operation.
@@ -54,6 +54,6 @@ This is contrasted to some other modded machines' behavior, which will try to op
 
 [[More Info|Network Controller]]
 
-## Examples
+# Examples
 
 This wiki will be updated eventually with examples and walkthroughs for creating different systems (such as the 7-segment display described above), hopefully as a way to "learn by doing" and get the user more familiar with Logic Networks.
