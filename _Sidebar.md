@@ -3,10 +3,11 @@
 * [[Mod Overview]]
 * [[Implementation Overview]]
 
+<hr>
+
 ### Usage
 <details>
 <summary>Network Programming</summary>
-<hr>
 
 * [[Network Graph]]
 * [[Signals]]
@@ -32,6 +33,8 @@
   * [[Linking Cards]]
 * [[Network Caches]]
 </details>
+
+<hr>
 
 ### Implementation
 <details>
