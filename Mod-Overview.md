@@ -38,7 +38,7 @@ Network Caches can be covered with a facade similarly to [Anchors](#Network-Anch
 ## Network Controllers
 *Main page: [[Network Controller]]*
 
-This is the heart of a network and does all of the heavy lifting: as mentioned previously, Network Anchors don't actually do anything on their own but serve as the in-world "anchor" for a network; a point for it to interact with the world. The Controller has a gui to configure (as of now) two settings, redstone control and ticks per operation.
+This is the heart of a network and does all of the heavy lifting: as mentioned previously, Network Anchors don't actually do anything on their own but serve as the in-world "anchor" for a network; a point for it to interact with the world. The Controller has a gui to configure (as of now) two settings, redstone control and ticks per operation, and a button to open the [[Network Graph]].
 
 Ticks per operation is pretty self-explanatory; it can be any value between 1 and 1200 (eventually configurable) and is the number of ticks between each network tick. A network tick is the execution of every *valid* operation in the network. You'll probably want to read up on what actually gets processed and how: [[Network Execution]] covers this information. Redstone control can be cycled through any of the following with left-click, and cycled backward with either right-click or shift-left-click:
 * `Always` - always runs
