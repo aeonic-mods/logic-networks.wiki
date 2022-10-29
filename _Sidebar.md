@@ -1,11 +1,11 @@
-## General
+### General
 * [[Home]]
 * [[Mod Overview]]
 * [[Implementation Overview]]
 
 ##
 
-## Usage
+### Usage
 #### Network Programming
 
 * [[Network Graph]]
@@ -33,7 +33,7 @@
 
 ##
 
-## Implementation
+### Implementation
 #### Adding Functionality
 
 * [[Adding Signals]]
