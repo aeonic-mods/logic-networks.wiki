@@ -9,7 +9,7 @@ Besides a few intermediary crafting components, the mod comprises of a few key b
 ### Network Anchors
 *Main page: [[Network Anchor]]*
 
-These serve as the I/O for your network. Every network (that's connected to the world somehow) will have at least one entry point or exit point linked to an anchor. These are unique among analogous blocks from other mods (such as XNet's connectors) in a few ways, but the major difference that may take getting used to is an anchor doesn't really "belong" to a network in the sense that others might. Rather, an anchor stands on its own and can be *referenced* by any number of networks that use it, as long as the anchor is loaded.
+These serve as the I/O for your network. Every network (that's connected to the world somehow) will have at least one entry point or exit point linked to an anchor. These are unique among analogous blocks from other mods (such as XNet's connectors) in a few ways, but the major difference that may take getting used to is an anchor doesn't really "belong" to a network in the sense that others might. Rather, an anchor stands on its own and can be *referenced* by any number of networks that use it, as long as the anchor is loaded. Further, each operation using an anchor only deals with one face of it; [[Linking Card|Linking Cards]] define a direction used by the network.
 
 By default, Network Anchors can interact with the world in a few ways:
 * Read and write [[analog|Analog Signals]] or [[boolean|Boolean Signals]] signals from/to any adjacent block or face
@@ -17,6 +17,10 @@ By default, Network Anchors can interact with the world in a few ways:
 * Read the [[NBT data|NBT Signals]] of any adjacent block
 * Fetch [[Block Info|Source Nodes#Block-Info]] of adjacent blocks
 * Fetch any other data via nodes listed under [[Source Nodes]] with an anchor link input
+
+Anchors have a GUI that shows when right-clicked, with a text box to edit the anchor's visual name, 6 tabs, and a linking card slot. The name is purely for your own organization; any linking cards you take out will have the same name as the anchor so you can tell what you're linking in your inventory and in the graph editor. The 6 tabs can be used to switch between faces, and you can extract a linking card pointing to whichever face is currently active. When initially opening the anchor GUI, the face that you right-clicked directly should be selected automatically.
+
+Network anchors can be hidden within any solid (full cube shaped) block by right-clicking to add a facade; it will then adopt the shape and hitbox of the block used. The anchor itself will still render, so if you use glass or a similar block as a facade, you'll see a glass block with the anchor block within it. The facade can be removed by right-clicking with a [[wrench|Wrench]] or shift-right-clicking with an empty hand.
 
 [[More Info|Network Anchor]]
 
@@ -26,6 +30,8 @@ By default, Network Anchors can interact with the world in a few ways:
 These serve as persistent data storage for a network, allowing any signal that's defined as cache-writable to be read or written (see [[Signals]] for a list). A network cache contains one single slot for data of each type; that is, if a redstone signal of 0 is written by an anchor on the north side, then a redstone signal of 15 is written by an anchor on the east side, the contained redstone value will be 15 as it overwrites the previous one. However, a separate integer signal value of 30 can be written and will be stored alongside the redstone value.
 
 Any data contained in a Network Cache is serialized and deserialized with the Cache block's loading and unloading; so, you don't need to worry about your data disappearing unless you overwrite it with something else.
+
+Network Caches can be covered with a facade similarly to [Anchors](#Network-Anchors), but they don't have a gui of their own.
 
 [[More Info|Network Cache]]
 
