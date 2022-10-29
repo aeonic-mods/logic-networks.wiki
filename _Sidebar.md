@@ -6,6 +6,7 @@
 ### Usage
 <details>
 <summary>Network Programming</summary>
+<hr>
 
 * [[Network Graph]]
 * [[Signals]]
