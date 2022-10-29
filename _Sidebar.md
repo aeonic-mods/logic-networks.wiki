@@ -10,8 +10,8 @@
 
 * [[Network Graph]]
 * [[Signals]]
-  * [[Analog|Redstone Analog Signals]]
-  * [[Boolean|Redstone Boolean Signals]]
+  * [[Analog|Analog Signals]]
+  * [[Boolean|Boolean Signals]]
   * [[Numerical|Numberical Signals]]
   * [[String|String Signals]]
   * [[NBT|NBT Signals]]
