@@ -1,8 +1,9 @@
 ### General
 * [[Home]]
+* [[Mod Overview]]
+* [[Implementation Overview]]
 
 ### Usage
-[[Mod Overview]]
 <details>
 <summary>Network Programming</summary>
 
@@ -32,7 +33,6 @@
 </details>
 
 ### Implementation
-[[Implementation Overview]]
 <details>
 <summary>Adding Functionality</summary>
 
