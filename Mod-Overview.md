@@ -3,6 +3,15 @@ Logic Networks is a mod about programming advanced logic and logistics systems a
 
 Rather than simply serving as the go-between for connected machines and interfaces, **Logic Networks serves more to manipulate signals passing through its programmable networks**--not just `A -> B`, but rather `A + B -> some complicated bullshit -> C`. As an example, massive redstone systems to decode binary digits for a 7-segment-display (with all the slowness of in-world redstone circuits) can be condensed and simplified to be entirely contained within a network, reading an integer input signal and outputting 7 different signals for the display--and doing it **all in a single server tick**.
 
+# Demos
+This is a demo of a convoluted node setup powering a 7-segment display. It reads analog values from the composter (denoting its fill level) and displays them through some overcomplicated boolean math.
+
+https://user-images.githubusercontent.com/21695337/213796943-7164ff61-f34e-4fcb-b10f-8df7695ed741.mp4
+
+This is a similar 7-segment display demo but the logic is massively simplified by the use of a precompiled truth table; the truth table is manually written to a network cache and then used to power the now two-digit display.
+
+https://user-images.githubusercontent.com/21695337/213797500-20b55d7d-454e-4e70-8d99-6b1d10455589.mp4
+
 # Getting Started
 Besides a few intermediary crafting components, the mod comprises of a few key blocks and items:
 
