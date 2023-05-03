@@ -1,7 +1,7 @@
 # Intro
 Logic Networks is a mod about programming advanced logic and logistics systems all within a graphical interface, similar to Unreal Engine blueprints or Blender (or Unity, or most other 3D software)'s shader editor. It aims to be **a streamlined, centrally controlled alternative** to popular logic mods such as Integrated Dynamics or XNet. Those mods (and others) absolutely have their strengths, but Logic Networks serves a different purpose.
 
-Rather than simply serving as the go-between for connected machines and interfaces, **Logic Networks serves more to manipulate signals passing through its programmable networks**--not just `A -> B`, but rather `A + B -> some complicated bullshit -> C`. As an example, massive redstone systems to decode binary digits for a 7-segment-display (with all the slowness of in-world redstone circuits) can be condensed and simplified to be entirely contained within a network, reading an integer input signal and outputting 7 different signals for the display--and doing it **all in a single server tick**.
+Rather than simply serving as the go-between for connected machines and interfaces, **Logic Networks serves more to manipulate signals passing through its programmable networks**--not just `A -> B`, but rather `A + B -> arbitrary logic -> C`. As an example, massive redstone systems to decode binary digits for a 7-segment-display (with all the slowness of in-world redstone circuits) can be condensed and simplified to be entirely contained within a network, reading an integer input signal and outputting 7 different signals for the display--and doing it **all in a single server tick**.
 
 # Getting Started
 Besides a few intermediary crafting components, the mod comprises of a few key blocks and items:
